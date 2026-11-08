@@ -38,7 +38,7 @@ Passionate software engineering student at the **University of Computer Studies,
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,vue,js,ts,html,css,tailwindcss" alt="React, Vue, JavaScript, TypeScript, HTML, CSS, Tailwind CSS" />
+    <img src="https://skillicons.dev/icons?i=react,vue,js,ts,html,css,tailwindcss,jquery" alt="React, Vue, JavaScript, TypeScript, HTML, CSS, Tailwind CSS" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@ Passionate software engineering student at the **University of Computer Studies,
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode,eclipse" alt="Git, GitHub, Docker, Vercel, Postman, VS Code, Eclipse" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode,eclipse,figma" alt="Git, GitHub, Docker, Vercel, Postman, VS Code, Eclipse" />
   </a>
 </p>
 
