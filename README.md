@@ -9,7 +9,7 @@ Passionate software engineering student at the **University of Computer Studies,
 
 ### 🌐 Digital Presence
 
-[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-FF5733?style=for-the-badge&logo=react&logoColor=white)](https://my-portfolio-chi-gold-48.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-FF5733?style=for-the-badge&logo=react&logoColor=white)](https://my-portfolio-pearl-tau-41.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pyae-sone-397976345/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pyae198022@gmail.com)
 
